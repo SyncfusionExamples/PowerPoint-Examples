@@ -13,6 +13,6 @@ IComment comment = slide.Comments.Add(100, 100, "Author1", "A1", "Check this wor
 comment.TextSelectionStart = 6;
 comment.TextSelectionLength = 10;
 //Save the PowerPoint Presentation
-pptxDoc.Save(Path.GetFullPath(@"output/TextSelectionComment.pptx"));
+pptxDoc.Save(Path.GetFullPath(@"Output/TextSelectionComment.pptx"));
 //Close the Presentation
 pptxDoc.Close();

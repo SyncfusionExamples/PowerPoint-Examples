@@ -19,6 +19,6 @@ IComment comment = slide.Comments.Add(
 //Get the slide item that the comment is attached to
 ISlideItem item = comment.SlideItem;
 //Save the PowerPoint Presentation
-pptxDoc.Save(Path.GetFullPath(@"output/Comment.pptx"));
+pptxDoc.Save(Path.GetFullPath(@"Output/Comment.pptx"));
 //Close the Presentation
 pptxDoc.Close();
