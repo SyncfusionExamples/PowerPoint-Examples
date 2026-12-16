@@ -1,0 +1,23 @@
+<html>
+  <head>
+    <title>PowerPoint Generator</title>
+  </head>
+  <body>
+    <h2>Generate PowerPoint Example</h2>
+    <button onclick="generatePowerPoint()">Create PowerPoint document</button>
+    <script>
+      async function generatePowerPoint() {
+        const response = await fetch('/generate-powerpoint');
+        const blob = await response.blob();
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Output.pptx';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        window.URL.revokeObjectURL(url);
+      }
+    </script>
+  </body>
+</html>
