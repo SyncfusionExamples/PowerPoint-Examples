@@ -1,0 +1,14 @@
+{
+  "name": "pptx-node-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Getting started with the JavaScript PowerPoint Library in a Node.js app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@syncfusion/ej2-pptx": "35.2.17",
+    "express": "^4.21.2"
+  }
+}

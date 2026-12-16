@@ -1,0 +1,18 @@
+{
+  "name": "pptx-typescript-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Getting started with the JavaScript PowerPoint Library in a TypeScript app",
+  "scripts": {
+    "start": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@syncfusion/ej2-pptx": "35.2.17"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
