@@ -1,0 +1,9 @@
+{
+  "name": "pptx-javascript-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Getting started with the JavaScript PowerPoint Library in a JavaScript app (CDN, no build step)",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
